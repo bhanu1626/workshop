@@ -1,0 +1,109 @@
+header{
+        background-color: rgb(58, 54, 54);
+        color: rgb(243, 237, 237);
+        padding: 10px 50px;
+        display:flex; /*arrange items in a row*/
+       justify-content: space-between; /*space between items*/
+       
+        
+    }
+
+    nav a{
+        color:rgb(223, 159, 159);
+        text-decoration:none;
+        margin-left: 10px;
+        font-size: 20px;
+    }
+
+    .logo{
+        margin: 0;
+    }
+
+    nav a:hover{
+        color:blue;/*change color on hover*/
+        font-size: 30px;/*increase font size on hover*/
+    }
+
+    section{
+    
+        margin:0 auto;
+        max-width: 500px;
+        padding: 40px 20px;
+        text-align: center;
+        
+    }
+
+    img{
+    
+        border-radius: 100px;
+        transition: transform 0.5s ease; 
+    }
+    .image-container:hover img{
+        transform: scale(1.1); 
+    }
+
+    li{
+       list-style-type: none;
+    }
+
+    .skills-list{
+    
+         margin: 0 auto;
+        padding: 10px;
+    }
+
+    .skills-list li{
+        background-color: lightblue;
+        margin: 15px 0 0;
+        padding: 10px;
+    }
+    form label{
+        display: block;
+        margin-bottom: 5px;
+    }
+    form input, form textarea{
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 10px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+    }
+    form{
+        text-align: left;
+    }
+    form button{
+        background-color: #4CAF50;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+.hero{
+    min-height: 50vh;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 50px;
+    text-align: left;
+    color: rgb(14, 13, 13);
+    background-color: #f5c9c9;
+}
+.heroimage{
+    max-width: 200px;
+    border-radius: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #444141;
+    flex-shrink: 0;
+}
+.cta-button{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: rgb(54, 53, 53);
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: 20px;
+}
